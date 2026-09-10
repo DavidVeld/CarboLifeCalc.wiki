@@ -18,7 +18,11 @@ _Know how to setup your software_
 _A quick overview of what the stand-alone calculator can do, and how it works._  
 **[03. Quick Overview (Revit)](https://github.com/DavidVeld/CarboLifeCalc/wiki/03.-Quick-Overview-(Revit))**  
 _A quick overview on how the Revit Add-in works, and how you can process your Revit model into the Carbo Life Calculator._  
-**[04. Modifying the Template](https://github.com/DavidVeld/CarboLifeCalc/wiki/04.-Modifying-the-Template)**  
+**[04. Materials and Templates](https://github.com/DavidVeld/CarboLifeCalc/wiki/04.-Materials-and-Templates)**  
 _This will teach you how you can edit and update your material template; the material database you will you for each calculation you start._  
 **[05. The Calculation](https://github.com/DavidVeld/CarboLifeCalc/wiki/05.-The-Calculation)**  
 _If you want to know more on how the embodied carbon calculation is done, please read this sections for a better understanding of its working, and explanation of the results._  
+**[06. Using CarboCroc: Carbo Life Calculations in Grasshopper](https://github.com/DavidVeld/CarboLifeCalc/wiki/06.-Using-CarboCroc:-Carbo-Life-Calculations-in-Grasshopper)**  
+_How to run a Carbo Life calculation from Rhino Grasshopper._  
+**[07. Shared Settings and Mapping](https://github.com/DavidVeld/CarboLifeCalc/wiki/07.-Shared-Settings-and-Mapping)**  
+_How the material mapping file works, and how to share one material database, one mapping file and one set of import settings across a team._  
